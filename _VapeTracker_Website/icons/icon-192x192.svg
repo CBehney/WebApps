@@ -1,0 +1,7 @@
+﻿<svg width="192" height="192" viewBox="0 0 192 192" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="96" cy="96" r="90" fill="#4CAF50" stroke="#388E3C" stroke-width="4"/>
+    <rect x="75" y="67" width="42" height="75" rx="8" fill="#FF5722" stroke="#D84315" stroke-width="2"/>
+    <rect x="82" y="60" width="28" height="8" rx="4" fill="#795548" stroke="#5D4037" stroke-width="1"/>
+    <circle cx="96" cy="105" r="6" fill="#FFC107" stroke="#FF8F00" stroke-width="1"/>
+    <text x="96" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="white">VAPE</text>
+</svg>

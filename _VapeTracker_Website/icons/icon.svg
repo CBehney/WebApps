@@ -1,0 +1,33 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#4CAF50;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#45a049;stop-opacity:1" />
+        </linearGradient>
+        <linearGradient id="vape" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#FF5722;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#E64A19;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+    
+    <!-- Background circle -->
+    <circle cx="256" cy="256" r="240" fill="url(#bg)" stroke="#388E3C" stroke-width="8"/>
+    
+    <!-- Vape device -->
+    <rect x="200" y="180" width="112" height="200" rx="20" fill="url(#vape)" stroke="#D84315" stroke-width="4"/>
+    
+    <!-- Vape tip -->
+    <rect x="220" y="160" width="72" height="20" rx="10" fill="#795548" stroke="#5D4037" stroke-width="2"/>
+    
+    <!-- Vape button -->
+    <circle cx="256" cy="280" r="15" fill="#FFC107" stroke="#FF8F00" stroke-width="2"/>
+    
+    <!-- Vapor clouds -->
+    <ellipse cx="180" cy="140" rx="25" ry="15" fill="rgba(255,255,255,0.3)"/>
+    <ellipse cx="160" cy="120" rx="20" ry="12" fill="rgba(255,255,255,0.2)"/>
+    <ellipse cx="140" cy="100" rx="15" ry="8" fill="rgba(255,255,255,0.1)"/>
+    
+    <!-- Text indicator -->
+    <rect x="180" y="400" width="152" height="40" rx="20" fill="rgba(255,255,255,0.9)"/>
+    <text x="256" y="425" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#333">TRACK</text>
+</svg> 
